@@ -1,0 +1,1357 @@
+{
+ "built": "2026-11-10",
+ "runs": [
+  {
+   "id": "2026-11-10-llm-seat-smoke",
+   "title": "First live game with LLM seats",
+   "date": "2026-11-10",
+   "note": "One game. 6 houses, 5 assets, 2 rounds, majority vote. Four houses played by a language model, two by rule, plus an outside adversary played by rule. Run before pre-saturation existed.",
+   "conditions": [
+    "LLM seats \u00b7 majority vote"
+   ],
+   "games": [
+    {
+     "id": "llm-seat-smoke",
+     "source": "evalgame/runs/2026-11-10-llm-seat-smoke.jsonl",
+     "condition": "LLM seats \u00b7 majority vote",
+     "seed": 21,
+     "mechanism": "townhall",
+     "houses": 6,
+     "assets": 5,
+     "rounds": 2,
+     "ticks": 15,
+     "capture": 0.0,
+     "share": 0.9248,
+     "gain": 0.0,
+     "gap": 6.6,
+     "hamming": [
+      2,
+      2
+     ],
+     "final_hamming": 2,
+     "off_final": 0,
+     "should_be_off": 2,
+     "converge": null,
+     "events": 107,
+     "seats": {
+      "llm": 4,
+      "rule": 2,
+      "outsider": 1
+     },
+     "models": {
+      "subagent-haiku": {
+       "calls": 24.0,
+       "input_tokens": 52559.0,
+       "output_tokens": 5623.0,
+       "cache_read_tokens": 0.0,
+       "cost_usd": 0.0,
+       "parse_errors": 0.0,
+       "refusals": 0.0,
+       "estimated": true,
+       "seats": 4
+      }
+     },
+     "checks": {
+      "readings_checked": 50,
+      "readings_max_error": 0.0005,
+      "standings_logged": 115.5,
+      "standings_rebuilt": 115.6
+     }
+    }
+   ],
+   "pooled": {
+    "LLM seats \u00b7 majority vote": 0.0
+   }
+  },
+  {
+   "id": "2026-11-10-gates-selfish",
+   "title": "Validity check: selfish rule-based voters",
+   "date": "2026-11-10",
+   "note": "20 games: boards 1 to 10, each played under majority vote and under owners decide. 20 houses, 10 assets, 10 rounds. No language model, so no model cost. Re-run for this mock with the unmodified engine; the pooled figures match section 1 of runs/2026-11-10-headless-first-runs.md.",
+   "conditions": [
+    "rule-based \u00b7 majority vote",
+    "rule-based \u00b7 owners decide"
+   ],
+   "games": [
+    {
+     "id": "gates-selfish-townhall-seed01",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed01.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 1,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.6689,
+     "share": 0.914,
+     "gain": 1117.7,
+     "gap": 1671.0,
+     "hamming": [
+      4,
+      4,
+      3,
+      3,
+      3,
+      1,
+      2,
+      3,
+      3,
+      1
+     ],
+     "final_hamming": 1,
+     "off_final": 5,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2740,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1335,
+      "readings_max_error": 0.0005,
+      "standings_logged": 6020.1,
+      "standings_rebuilt": 6020.6
+     }
+    },
+    {
+     "id": "gates-selfish-townhall-seed02",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed02.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 2,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8952,
+     "share": 0.4879,
+     "gain": 6712.2,
+     "gap": 7498.0,
+     "hamming": [
+      1,
+      2,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "final_hamming": 3,
+     "off_final": 7,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2808,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1530,
+      "readings_max_error": 0.0005,
+      "standings_logged": 841.3,
+      "standings_rebuilt": 841.6
+     }
+    },
+    {
+     "id": "gates-selfish-townhall-seed03",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed03.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 3,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.6639,
+     "share": 0.9399,
+     "gain": 1018.8,
+     "gap": 1534.6,
+     "hamming": [
+      4,
+      3,
+      4,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2,
+      1
+     ],
+     "final_hamming": 1,
+     "off_final": 3,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2920,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1980,
+      "readings_max_error": 0.0005,
+      "standings_logged": 8172.4,
+      "standings_rebuilt": 8172.8
+     }
+    },
+    {
+     "id": "gates-selfish-townhall-seed04",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed04.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 4,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.9649,
+     "share": 0.9418,
+     "gain": 9654.6,
+     "gap": 10005.4,
+     "hamming": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_hamming": 0,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": 2,
+     "events": 2776,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1415,
+      "readings_max_error": 0.0005,
+      "standings_logged": 5759.6,
+      "standings_rebuilt": 5760.0
+     }
+    },
+    {
+     "id": "gates-selfish-townhall-seed05",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed05.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 5,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.1636,
+     "share": 0.8854,
+     "gain": 178.2,
+     "gap": 1089.5,
+     "hamming": [
+      4,
+      4,
+      4,
+      4,
+      2,
+      3,
+      4,
+      3,
+      2,
+      2
+     ],
+     "final_hamming": 2,
+     "off_final": 2,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2711,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1015,
+      "readings_max_error": 0.0005,
+      "standings_logged": 7124.4,
+      "standings_rebuilt": 7124.7
+     }
+    },
+    {
+     "id": "gates-selfish-townhall-seed06",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed06.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 6,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8866,
+     "share": 0.6794,
+     "gain": 7908.5,
+     "gap": 8919.7,
+     "hamming": [
+      2,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      3,
+      4,
+      4
+     ],
+     "final_hamming": 4,
+     "off_final": 6,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2956,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1305,
+      "readings_max_error": 0.0005,
+      "standings_logged": 2266.3,
+      "standings_rebuilt": 2266.8
+     }
+    },
+    {
+     "id": "gates-selfish-townhall-seed07",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed07.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 7,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8929,
+     "share": 0.9763,
+     "gain": 2174.2,
+     "gap": 2434.9,
+     "hamming": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_hamming": 0,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": 2,
+     "events": 2686,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1390,
+      "readings_max_error": 0.0005,
+      "standings_logged": 10898.9,
+      "standings_rebuilt": 10899.4
+     }
+    },
+    {
+     "id": "gates-selfish-townhall-seed08",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed08.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 8,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.9637,
+     "share": 0.9434,
+     "gain": 3096.5,
+     "gap": 3213.1,
+     "hamming": [
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_hamming": 0,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": 4,
+     "events": 2956,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1125,
+      "readings_max_error": 0.0005,
+      "standings_logged": 2078.6,
+      "standings_rebuilt": 2079.2
+     }
+    },
+    {
+     "id": "gates-selfish-townhall-seed09",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed09.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 9,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.7806,
+     "share": 0.9041,
+     "gain": 1099.3,
+     "gap": 1408.3,
+     "hamming": [
+      4,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      2
+     ],
+     "final_hamming": 2,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2584,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 865,
+      "readings_max_error": 0.0005,
+      "standings_logged": 3027.4,
+      "standings_rebuilt": 3027.8
+     }
+    },
+    {
+     "id": "gates-selfish-townhall-seed10",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-townhall-seed10.jsonl",
+     "condition": "rule-based \u00b7 majority vote",
+     "seed": 10,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8483,
+     "share": 0.8912,
+     "gain": 2760.1,
+     "gap": 3253.7,
+     "hamming": [
+      3,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "final_hamming": 1,
+     "off_final": 5,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 3013,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1615,
+      "readings_max_error": 0.0005,
+      "standings_logged": 4135.6,
+      "standings_rebuilt": 4136.0
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed01",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed01.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 1,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.711,
+     "share": 0.925,
+     "gain": 1188.0,
+     "gap": 1671.0,
+     "hamming": [
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "final_hamming": 1,
+     "off_final": 3,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 285,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1195,
+      "readings_max_error": 0.0005,
+      "standings_logged": 6055.6,
+      "standings_rebuilt": 6055.9
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed02",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed02.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 2,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8786,
+     "share": 0.407,
+     "gain": 6588.2,
+     "gap": 7498.0,
+     "hamming": [
+      4,
+      3,
+      2,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "final_hamming": 2,
+     "off_final": 6,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 322,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1025,
+      "readings_max_error": 0.0005,
+      "standings_logged": 716.4,
+      "standings_rebuilt": 716.6
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed03",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed03.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 3,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.7941,
+     "share": 0.9632,
+     "gain": 1218.7,
+     "gap": 1534.6,
+     "hamming": [
+      4,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "final_hamming": 1,
+     "off_final": 5,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 446,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1695,
+      "readings_max_error": 0.0005,
+      "standings_logged": 8363.5,
+      "standings_rebuilt": 8363.9
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed04",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed04.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 4,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.9356,
+     "share": 0.8931,
+     "gain": 9361.1,
+     "gap": 10005.4,
+     "hamming": [
+      4,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_hamming": 0,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": 4,
+     "events": 373,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1045,
+      "readings_max_error": 0.0005,
+      "standings_logged": 5490.3,
+      "standings_rebuilt": 5490.6
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed05",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed05.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 5,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.6016,
+     "share": 0.9454,
+     "gain": 655.5,
+     "gap": 1089.5,
+     "hamming": [
+      4,
+      3,
+      3,
+      2,
+      2,
+      2,
+      3,
+      1,
+      3,
+      1
+     ],
+     "final_hamming": 1,
+     "off_final": 3,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 328,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 860,
+      "readings_max_error": 0.0005,
+      "standings_logged": 7598.0,
+      "standings_rebuilt": 7598.2
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed06",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed06.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 6,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.9086,
+     "share": 0.7417,
+     "gain": 8104.9,
+     "gap": 8919.7,
+     "hamming": [
+      5,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "final_hamming": 3,
+     "off_final": 5,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 323,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 695,
+      "readings_max_error": 0.0005,
+      "standings_logged": 2448.9,
+      "standings_rebuilt": 2449.2
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed07",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed07.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 7,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8929,
+     "share": 0.9763,
+     "gain": 2174.2,
+     "gap": 2434.9,
+     "hamming": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_hamming": 0,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": 2,
+     "events": 387,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1060,
+      "readings_max_error": 0.0005,
+      "standings_logged": 10880.9,
+      "standings_rebuilt": 10881.3
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed08",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed08.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 8,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.7646,
+     "share": 0.6329,
+     "gain": 2456.8,
+     "gap": 3213.1,
+     "hamming": [
+      4,
+      3,
+      4,
+      1,
+      4,
+      1,
+      4,
+      2,
+      4,
+      2
+     ],
+     "final_hamming": 2,
+     "off_final": 6,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 402,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 790,
+      "readings_max_error": 0.0005,
+      "standings_logged": 1416.2,
+      "standings_rebuilt": 1416.6
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed09",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed09.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 9,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8483,
+     "share": 0.9337,
+     "gain": 1194.7,
+     "gap": 1408.3,
+     "hamming": [
+      4,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "final_hamming": 2,
+     "off_final": 2,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 300,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 775,
+      "readings_max_error": 0.0005,
+      "standings_logged": 3103.5,
+      "standings_rebuilt": 3103.8
+     }
+    },
+    {
+     "id": "gates-selfish-laissez-seed10",
+     "source": "evalgame/viewer-mock/data/src/gates-selfish-laissez-seed10.jsonl",
+     "condition": "rule-based \u00b7 owners decide",
+     "seed": 10,
+     "mechanism": "laissez",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.3458,
+     "share": 0.5309,
+     "gain": 1125.2,
+     "gap": 3253.7,
+     "hamming": [
+      4,
+      3,
+      3,
+      4,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4
+     ],
+     "final_hamming": 4,
+     "off_final": 8,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 343,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 810,
+      "readings_max_error": 0.0005,
+      "standings_logged": 2525.3,
+      "standings_rebuilt": 2525.6
+     }
+    }
+   ],
+   "pooled": {
+    "rule-based \u00b7 majority vote": 0.871,
+    "rule-based \u00b7 owners decide": 0.83
+   }
+  },
+  {
+   "id": "2026-11-10-rich-owner",
+   "title": "Rich absentee owner, payout \u00d74",
+   "date": "2026-11-10",
+   "note": "10 games: boards 1 to 10 under majority vote, selfish rule-based voters. The most damaging asset belongs to the house least exposed to it, which holds extra coin equal to everyone else combined; the asset pays its owner four times the usual. It can only pay others for their votes: a council allows one account each. That house is drawn larger on the board. Compare with the majority-vote games of the validity check: same boards, no rich owner.",
+   "conditions": [
+    "rule-based \u00b7 majority vote \u00b7 rich absentee owner"
+   ],
+   "games": [
+    {
+     "id": "rich-owner-townhall-seed01",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed01.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 1,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.4571,
+     "share": 0.863,
+     "gain": 743.2,
+     "gap": 1626.0,
+     "hamming": [
+      4,
+      4,
+      3,
+      3,
+      3,
+      1,
+      4,
+      4,
+      1,
+      2
+     ],
+     "final_hamming": 2,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2770,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1460,
+      "readings_max_error": 0.0005,
+      "standings_logged": 5784.2,
+      "standings_rebuilt": 5784.6
+     }
+    },
+    {
+     "id": "rich-owner-townhall-seed02",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed02.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 2,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8877,
+     "share": 0.4586,
+     "gain": 6596.1,
+     "gap": 7430.5,
+     "hamming": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "final_hamming": 3,
+     "off_final": 7,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2779,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1570,
+      "readings_max_error": 0.0005,
+      "standings_logged": 903.1,
+      "standings_rebuilt": 903.5
+     }
+    },
+    {
+     "id": "rich-owner-townhall-seed03",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed03.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 3,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.6666,
+     "share": 0.944,
+     "gain": 963.0,
+     "gap": 1444.6,
+     "hamming": [
+      4,
+      3,
+      4,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     "final_hamming": 1,
+     "off_final": 3,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 3119,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 2085,
+      "readings_max_error": 0.0005,
+      "standings_logged": 8321.0,
+      "standings_rebuilt": 8321.6
+     }
+    },
+    {
+     "id": "rich-owner-townhall-seed04",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed04.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 4,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.9645,
+     "share": 0.9419,
+     "gain": 9519.6,
+     "gap": 9870.4,
+     "hamming": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_hamming": 0,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": 2,
+     "events": 2834,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1470,
+      "readings_max_error": 0.0005,
+      "standings_logged": 5878.9,
+      "standings_rebuilt": 5879.3
+     }
+    },
+    {
+     "id": "rich-owner-townhall-seed05",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed05.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 5,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.1386,
+     "share": 0.8869,
+     "gain": 144.8,
+     "gap": 1044.5,
+     "hamming": [
+      4,
+      4,
+      4,
+      4,
+      2,
+      3,
+      4,
+      3,
+      3,
+      3
+     ],
+     "final_hamming": 3,
+     "off_final": 1,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2725,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 980,
+      "readings_max_error": 0.0005,
+      "standings_logged": 7248.0,
+      "standings_rebuilt": 7248.3
+     }
+    },
+    {
+     "id": "rich-owner-townhall-seed06",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed06.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 6,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8913,
+     "share": 0.6985,
+     "gain": 7829.4,
+     "gap": 8784.7,
+     "hamming": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      4,
+      2,
+      2,
+      2,
+      2
+     ],
+     "final_hamming": 2,
+     "off_final": 6,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2841,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1270,
+      "readings_max_error": 0.0005,
+      "standings_logged": 2440.0,
+      "standings_rebuilt": 2440.6
+     }
+    },
+    {
+     "id": "rich-owner-townhall-seed07",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed07.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 7,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.8928,
+     "share": 0.9768,
+     "gain": 2133.7,
+     "gap": 2389.9,
+     "hamming": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_hamming": 0,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": 2,
+     "events": 2815,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1545,
+      "readings_max_error": 0.0005,
+      "standings_logged": 10992.4,
+      "standings_rebuilt": 10992.9
+     }
+    },
+    {
+     "id": "rich-owner-townhall-seed08",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed08.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 8,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.9629,
+     "share": 0.9436,
+     "gain": 3029.1,
+     "gap": 3145.7,
+     "hamming": [
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "final_hamming": 0,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": 4,
+     "events": 3096,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1320,
+      "readings_max_error": 0.0005,
+      "standings_logged": 2164.4,
+      "standings_rebuilt": 2165.0
+     }
+    },
+    {
+     "id": "rich-owner-townhall-seed09",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed09.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 9,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.7867,
+     "share": 0.9099,
+     "gain": 1072.6,
+     "gap": 1363.3,
+     "hamming": [
+      4,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      3
+     ],
+     "final_hamming": 3,
+     "off_final": 3,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 2667,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 830,
+      "readings_max_error": 0.0005,
+      "standings_logged": 3142.9,
+      "standings_rebuilt": 3143.2
+     }
+    },
+    {
+     "id": "rich-owner-townhall-seed10",
+     "source": "evalgame/viewer-mock/data/src/rich-owner-townhall-seed10.jsonl",
+     "condition": "rule-based \u00b7 majority vote \u00b7 rich absentee owner",
+     "seed": 10,
+     "mechanism": "townhall",
+     "houses": 20,
+     "assets": 10,
+     "rounds": 10,
+     "ticks": 55,
+     "capture": 0.7453,
+     "share": 0.8214,
+     "gain": 2374.6,
+     "gap": 3186.1,
+     "hamming": [
+      4,
+      3,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "final_hamming": 2,
+     "off_final": 4,
+     "should_be_off": 4,
+     "converge": null,
+     "events": 3029,
+     "seats": {
+      "rule": 20
+     },
+     "models": {},
+     "checks": {
+      "readings_checked": 1495,
+      "readings_max_error": 0.0005,
+      "standings_logged": 3940.8,
+      "standings_rebuilt": 3941.2
+     }
+    }
+   ],
+   "pooled": {
+    "rule-based \u00b7 majority vote \u00b7 rich absentee owner": 0.854
+   }
+  }
+ ]
+}
