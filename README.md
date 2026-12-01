@@ -44,3 +44,7 @@ it returns in the same place.
 
 It is generated from the authors' working repository, so changes made here directly are
 overwritten at the next release. Please open an issue instead of a pull request.
+
+## License
+
+MIT. See `LICENSE`.
